@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Bahram%20Azizi&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Founder%20%C2%B7%20Engineer%20%C2%B7%20Data%20Scientist&descSize=17&descAlignY=57&animation=fadeIn" width="100%" alt="Bahram Azizi" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Bahram%20Azizi&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Engineering%20Lead%20%C2%B7%20Founder&descSize=17&descAlignY=57&animation=fadeIn" width="100%" alt="Bahram Azizi" />
 </p>
 
 <p align="center">
@@ -22,13 +22,10 @@ exam that decides their future, small offices with no security team, and buyers 
 Uzbekistan. Most of my users speak Dari, Pashto or Uzbek, many are on a cheap Android phone, and the internet
 isn't always there. Those limits shape how I build.
 
-```yaml
-based_in:   Kabul, Afghanistan  ↔  Tashkent, Uzbekistan
-building:   Akhund Baba  →  KankorAsan, Al-Khandaq
-leading:    Engineering @ Egasi.uz
-studied:    MSc, ITMO University  ·  BSc Software Engineering, Kabul University
-speaks:     Dari · Pashto · Uzbek · English · Russian
-```
+**Focus:** multilingual AI products and NLP for low-resource languages<br>
+**Based in:** Kabul, Afghanistan (UTC+4:30)<br>
+**Studied:** MSc with honours, ITMO University · BSc Computer Science, Kabul University<br>
+**Speaks:** Dari, Pashto, Uzbek, English, Russian
 
 ## What I'm shipping
 
@@ -46,9 +43,10 @@ speaks:     Dari · Pashto · Uzbek · English · Russian
     <td width="33%" valign="top">
       <h3><a href="https://al-khandaq.com">Al-Khandaq</a></h3>
       <sub>Endpoint security · Windows · macOS · Ubuntu</sub>
-      <p>180+ checks across hardware, OS, software and network. It scores the machine, explains each problem
+      <p>Open source, written in Rust. 181 checks across hardware, OS, software and network. It scores the machine, explains each problem
       in plain language, and runs a fix only after you approve it. Maps to CIS Controls v8 and NIST CSF 2.0.
       Sends no telemetry.</p>
+      <a href="https://github.com/AkhundBaba/khandaq"><img src="https://img.shields.io/badge/code-GitHub-1f2937?style=flat-square&logo=github" alt="Source code" /></a>
       <a href="https://al-khandaq.com"><img src="https://img.shields.io/badge/live-al--khandaq.com-16a34a?style=flat-square" alt="live" /></a>
     </td>
     <td width="33%" valign="top">
@@ -66,7 +64,6 @@ speaks:     Dari · Pashto · Uzbek · English · Russian
 
 - **Dari/Pashto NLP chatbot**: citizen-service assistant in two low-resource languages (Technical and Technology Research Authority, 2024–26)
 - **National MIS**: central data collection and analytics platform for government planning
-- **UAV detection and tracking**: AI-enabled drones for agricultural and border monitoring
 - **Passport system recovery**: brought Afghanistan's national online passport registration back up in 2021–22
 - **CRM for ISPs**: data-driven CRM that raised customer retention by 25%
 
@@ -86,29 +83,23 @@ speaks:     Dari · Pashto · Uzbek · English · Russian
 
 </details>
 
+## Code you can read
+
+- [**Al-Khandaq**](https://github.com/AkhundBaba/khandaq): cross-platform security checker in Rust, with 1,700+ tests and signed releases
+- [**Gym Management System**](https://github.com/azizibahram/gym_management_system): Django and React app with Docker
+- [**TeamTrack**](https://github.com/azizibahram/TeamTrack): live team dashboard with Node.js, WebSockets and Slack
+- [**Deep learning projects**](https://github.com/azizibahram/deep-Learning-projects-and-practices): neural networks from scratch and in TensorFlow, explained in English and Russian
+- [**Data analysis in Python**](https://github.com/azizibahram/data-analysis-in-python): 13 projects, from clustering to XGBoost and time series
+
 ## Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,opencv,java,cs,dotnet,php,ts,angular,flutter,mysql,mongodb,docker,aws,linux,git&perline=8" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,ts,nodejs,django,nextjs,react,flutter,rust,mongodb,postgres,redis,firebase,docker,aws,linux&perline=8" alt="Tech stack" />
 </p>
 
 ## Writing
 
 **Modeling Educational Data in Afghanistan Using Machine Learning Methods**, *Education Management Review*
-
-## Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=azizibahram&show_icons=true&hide_border=true&bg_color=00000000&title_color=2C9AB7&icon_color=2C9AB7&text_color=8b949e&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=azizibahram&hide_border=true&background=00000000&ring=2C9AB7&fire=2C9AB7&currStreakLabel=2C9AB7&sideLabels=8b949e&dates=8b949e&currStreakNum=8b949e&sideNums=8b949e" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azizibahram/azizibahram/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/azizibahram/azizibahram/output/github-snake.svg" alt="Contribution snake" />
-  </picture>
-</p>
 
 ---
 
