@@ -86,6 +86,7 @@ isn't always there. Those limits shape how I build.
 ## Code you can read
 
 - [**Al-Khandaq**](https://github.com/AkhundBaba/khandaq): cross-platform security checker in Rust, with 1,700+ tests and signed releases
+- [**liquid_glass_widgets**](https://github.com/sdegenaar/liquid_glass_widgets/pulls?q=author%3Aazizibahram): four merged pull requests to a popular Flutter UI package, on right-to-left layout, accessibility and rendering
 - [**Gym Management System**](https://github.com/azizibahram/gym_management_system): Django and React app with Docker
 - [**TeamTrack**](https://github.com/azizibahram/TeamTrack): live team dashboard with Node.js, WebSockets and Slack
 - [**Deep learning projects**](https://github.com/azizibahram/deep-Learning-projects-and-practices): neural networks from scratch and in TensorFlow, explained in English and Russian
